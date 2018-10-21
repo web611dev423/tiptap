@@ -1,5 +1,5 @@
 import { setBlockType } from 'tiptap-commands'
-import Node from '../utils/node'
+import Node from '../Utils/Node'
 
 export default class ParagraphNode extends Node {
 

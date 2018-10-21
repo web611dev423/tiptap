@@ -1,4 +1,4 @@
-import Extension from './extension'
+import Extension from './Extension'
 
 export default class Mark extends Extension {
 

@@ -1,4 +1,4 @@
-import Node from '../utils/node'
+import Node from '../Utils/Node'
 
 export default class DocNode extends Node {
 
