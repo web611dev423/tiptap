@@ -14,4 +14,8 @@ export default abstract class Node extends Extension {
     return null
   }
 
+  get schemaType() {
+    return this.editor.schema.nodes[this.name]
+  }
+
 }
