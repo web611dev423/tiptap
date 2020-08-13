@@ -8,7 +8,7 @@ import Code from '@tiptap/extension-code'
 import CodeBlock from '@tiptap/extension-codeblock'
 import Heading from '@tiptap/extension-heading'
 
-export default function extensions() {
+export default function defaultExtensions() {
   return [
     new Document(),
     new History(),
