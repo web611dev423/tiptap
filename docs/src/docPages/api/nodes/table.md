@@ -5,3 +5,10 @@ We need your support to maintain, update, support and develop tiptap 2. If you�
 :::
 
 TODO
+
+⚠️ Preview
+
+Tasks
+- backspace: when all cells are selected, delete table
+
+<demo name="Nodes/Table" />
