@@ -26,11 +26,11 @@ export default {
       ],
       content: `
         <p>
-          This is a radically reduced version of tiptap. It has support for a document, with paragraphs and text. That’s it. It’s probably too much for real minimalists though.
+          This is still the text editor you’re used to, but enriched with node views.
         </p>
-        <vue-component></vue-component>
+        <vue-component count="0"></vue-component>
         <p>
-          The paragraph extension is not really required, but you need at least one node. Sure, that node can be something different.
+          Did you see that? That’s a Vue component. We are really living in the future.
         </p>
       `,
     })
@@ -48,5 +48,16 @@ export default {
   > * + * {
     margin-top: 0.75em;
   }
+}
+
+.output {
+  background-color: #0D0D0D;
+  color: #fff;
+  padding: 1rem;
+  font-family: monospace;
+  font-size: 1.1rem;
+  border-radius: 0.5rem;
+  margin: 1rem 0;
+  position: relative;
 }
 </style>

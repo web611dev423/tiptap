@@ -9,6 +9,14 @@ export default Node.create({
 
   atom: true,
 
+  addAttributes() {
+    return {
+      count: {
+        default: 0,
+      },
+    }
+  },
+
   parseHTML() {
     return [
       {
