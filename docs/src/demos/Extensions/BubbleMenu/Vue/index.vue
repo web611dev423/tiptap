@@ -38,7 +38,7 @@ export default {
       ],
       content: `
         <p>
-          Hey, try to select some text here. There will popup a menu for selecting some inline styles. Remember: you have full control about content and styling of this menu.
+          Hey, try to select some text here. You’ll see a formatting menu pop up. And as always, you are in full control about content and styling of this menu.
         </p>
       `,
     })
