@@ -3,15 +3,9 @@ context('/src/Examples/CSSModules/Vue/', () => {
     cy.visit('/src/Examples/CSSModules/Vue/')
   })
 
-  beforeEach(() => {
-    cy.get('.ProseMirror').then(([{ editor }]) => {
-      editor.commands.setContent('<h1>Example Text</h1>')
-      cy.get('.ProseMirror').type('{selectall}')
-    })
-  })
-
-  it('should apply a red headline style to h1', () => {
-    cy.get('.ProseMirror h1').should('exist')
-    cy.get('.ProseMirror h1').should('have.css', 'color', 'rgb(255, 0, 0)')
+  it('should apply a randomly generated class that adds padding and background color to the toolbar', () => {
+    cy.get('.toolbar').should('exist')
+    cy.get('.toolbar').should('have.css', 'background-color', 'rgb(255, 0, 0)')
+    cy.get('.toolbar').should('have.css', 'padding', '16px')
   })
 })
